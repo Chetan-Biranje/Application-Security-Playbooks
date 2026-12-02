@@ -1,6 +1,7 @@
 """New AI-assisted offline synthetic regression example; not recovered research evidence."""
 import unittest
 
+
 def review_ready(controls):
     return bool(controls) and all(c.get("status") == "pass" and bool(c.get("evidence")) for c in controls)
 

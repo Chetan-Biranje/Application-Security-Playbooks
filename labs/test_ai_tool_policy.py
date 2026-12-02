@@ -1,6 +1,7 @@
 """Offline LLM tool authorization boundary; no model calls."""
 import unittest
 
+
 def tool_allowed(tool, approved_tools, user_approved, trusted_origin):
     return (isinstance(tool, str) and tool in approved_tools
             and user_approved is True and trusted_origin is True)
